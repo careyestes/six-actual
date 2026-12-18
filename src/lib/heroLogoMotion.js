@@ -139,7 +139,7 @@ export const heroOptions = {
 			restAt: 'fill+=0.9',
 			restDuration: 1.4
 		},
-		// Wordmark (SIX ACTUAL / A.I. // INTEL.) under the shield. Builds itself like the
+		// Wordmark (SIX ACTUAL) under the shield. Builds itself like the
 		// shield — outline traced, fragments assemble, flash — starting at the 'seat' label,
 		// the moment the shield pushes back toward the camera (the lines halt there too).
 		text: {

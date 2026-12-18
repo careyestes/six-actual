@@ -257,7 +257,7 @@
       // The GLB's own glyphs are not used; the lockup is rebuilt from font outlines.
       textGroup.visible = false;
 
-      // Wordmark (SIX ACTUAL / A.I. // INTEL.) under the shield; builds itself as it seats.
+      // Wordmark (SIX ACTUAL) under the shield; builds itself as it seats.
       const wordmark = heroOption.text
         ? createWordmark({
             textGroup,

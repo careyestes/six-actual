@@ -21,7 +21,7 @@ import { idleMotion } from '$lib/heroLogoMotion.js';
  * @property {(material: import('three').Material | import('three').Material[], fn: (m: import('three').Material) => void) => void} eachMat
  * @property {number} [wireInnerFraction] fraction of wire segments that make up the inner "6" (laser-first)
  * @property {{ opacity: number, energy: number, live: number }} [auraProgress] darting line field (outside the mark)
- * @property {import('$lib/heroWordmark.js').Wordmark | null} [wordmark] SIX ACTUAL / A.I. // INTEL. lockup under the shield
+ * @property {import('$lib/heroWordmark.js').Wordmark | null} [wordmark] SIX ACTUAL lockup under the shield
  * @property {() => void} [onComplete]
  */
 

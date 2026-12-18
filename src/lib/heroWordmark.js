@@ -2,7 +2,6 @@
  * Wordmark lockup built under the hero shield:
  *
  *   SIX ACTUAL        (Chakra Petch Bold, ~1.8× the shield's width)
- *   A.I. // INTEL.    (Chakra Petch Medium, tracked out)
  *
  * Glyph outlines come from `heroWordmarkPaths.js` (real font outlines, laid out to
  * match the supplied lockup) and are extruded into solid meshes. Each line then
